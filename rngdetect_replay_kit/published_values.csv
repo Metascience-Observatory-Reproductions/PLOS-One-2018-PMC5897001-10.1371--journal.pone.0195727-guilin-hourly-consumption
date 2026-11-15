@@ -1,0 +1,12 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,0,pone.0195727.s002.xls [Power consumption] B17,,1.5943,5.0000000050000005e-05,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,1,pone.0195727.s002.xls [Power consumption] C17,,1.140901,5.000000005e-07,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,2,pone.0195727.s002.xls [Power consumption] D17,,1.6663,5.0000000050000005e-05,round,0.000125461,0,held at the column's bound (clipped)
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,3,pone.0195727.s002.xls [Power consumption] E17,,1.29296,5.000000005000001e-06,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,4,pone.0195727.s002.xls [Power consumption] F17,,0.567714081442451,1e-10,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,5,pone.0195727.s002.xls [Power consumption] G17,,1.11685,5.000000005000001e-06,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,6,pone.0195727.s002.xls [Power consumption] H17,,0.41169,5.000000005000001e-06,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,7,pone.0195727.s002.xls [Power consumption] I17,,0.4982,5.0000000050000005e-05,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,8,pone.0195727.s002.xls [Power consumption] J17,,1.14685,5.000000005000001e-06,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,9,pone.0195727.s002.xls [Power consumption] K17,,0.890011087535668,1e-10,round,0.000125461,1,
+F1B1,rng_s_pone_0195727_s002_power_consumptio_numpy_legacy_5489,10,pone.0195727.s002.xls [Power consumption] L17,,0.693994487377755,1e-10,round,0.000125461,1,
