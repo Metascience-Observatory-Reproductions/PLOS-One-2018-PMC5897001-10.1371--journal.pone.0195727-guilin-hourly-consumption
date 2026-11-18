@@ -34,9 +34,47 @@ The recipe, in MATLAB (the paper's S1 File is a MATLAB program, "Please run the 
 ```matlab
 rng('default')                        % Mersenne Twister, seed 5489
 rand(927,1);                          % 927 earlier draws, unused
-for h = 1:24                          % rows 00:00~00:59 ... 23:00~23:59
+Total = [7.82 7.51 8.01 7.91 5.93 7.92 12.11 11.02 11.56 10.1 10.55 10.92 10.82 11.02 10.61 12.2 15.12 13.89 14.11 16.05 15.56 14.22 16.04 8.3];   % column "Total" (published, not generated)
+% Decimals each district cell is printed with (99 = 15 significant digits, not cut);
+% one row per hour 00:00~00:59 to 23:00~23:59, columns Lingui, Xiangshan, Yanshan, Qixing,
+% Diecai, Xiufeng, Lingchuan, Linggui, Xingan, Pingle, Yangshuo
+dec = [
+         2  6  4  6 99  5  4  4  5 99 99;
+         4  5  5  5 99  5  4  5  3 99 99;
+         4  5  6  5 99  4  4  5 99 99 99;
+         5  5  6  6 99  6  5  4 99 99 99;
+         6  6 99  5 99  6  4  4 99 99 99;
+         5  5 99  5 99  6  3  4 99 99 99;
+         5  4 99  6 99  5  4  4  5 99 99;
+         7  2 99  5 99  5  5  4  4 99 99;
+         7  5 99  5 99  5  6  5 99 99  6;
+         5  6  5  6 99  5  5  4 99 99  6;
+         4  5  5  4 99  3  4  4 99 99  4;
+         4  5  5  6 99  5  4  4 99 99  5;
+         5  6  6  5 99  4  5  4  4 99 99;
+         4  6  4  5 99  5  5  4  5 99 99;
+         5  6  5  6 99  5  4  4 99  4 99;
+         6  6  6  5 99  5  4  4 99  4 99;
+         6  5  5  5 99  5  3  4 99  5 99;
+         5  6  4  5 99  5  3  4  5  5 99;
+         5  5  6  4 99  5  4  4 99 99 99;
+         5  6  5  5 99  5  4  3 99 99 99;
+         6  4  3  5 99  5  4  4 99 99 99;
+         6  5  5  5 99  5  4  3 99 99 99;
+         4  6  5  6 99  5  3  4 99 99 99;
+         4  5  3  5 99  4  4  4 99 99 99 
+      ];
+Power = zeros(24, 11);
+for h = 1:24                          % rows 00:00~00:59 to 23:00~23:59
     u = rand(1,11);                   % one draw per district
     g = u * Total(h) / sum(u);        % the 11 district values of that hour
+    for k = 1:11
+        if dec(h,k) < 99              % cells printed with fewer digits are cut off, not rounded
+            g(k) = floor(g(k) * 10^dec(h,k)) / 10^dec(h,k);
+        end
+    end
+    Power(h,:) = g;                   % sheet "Power consumption", hour h
+    fprintf('%02d:00 %s\n', h-1, sprintf(' %.15g', g));
 end
 ```
 
